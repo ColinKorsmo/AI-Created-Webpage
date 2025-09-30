@@ -1,0 +1,729 @@
+/* Custom styles for Professional Email Preferences Form */
+
+/* Light and Dark Mode Base Styles */
+.light-mode {
+    background-color: #f9fafb;
+    color: #333333;
+    transition: all 0.3s ease;
+}
+
+.dark-mode {
+    background-color: #121826;
+    color: #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Dark Mode Toggle */
+#darkModeToggle:checked {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+}
+
+.dark-mode-toggle .form-check-input {
+    width: 2.5em;
+    height: 1.25em;
+    cursor: pointer;
+}
+
+.dark-mode-toggle .bi-moon-fill {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.dark-mode .dark-mode-toggle .bi-moon-fill {
+    color: #a5b4fc;
+}
+
+/* Professional Header & Footer */
+.professional-header {
+    background-color: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.professional-footer {
+    background-color: #f9fafb;
+    border-top: 1px solid #e5e7eb;
+}
+
+.logo-text {
+    font-size: 1.1rem;
+    color: #1e293b;
+}
+
+.professional-footer a {
+    color: #6b7280;
+}
+
+.professional-footer a:hover {
+    color: #4b5563;
+}
+
+/* Navigation Bar Styling */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-size: 1.1rem;
+}
+
+.nav-link {
+    color: #4b5563 !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #4f46e5 !important;
+}
+
+.nav-link.active {
+    color: #4f46e5 !important;
+}
+
+.dropdown-item {
+    font-size: 0.95rem;
+    padding: 0.5rem 1.5rem;
+}
+
+.dropdown-item.active {
+    background-color: rgba(79, 70, 229, 0.1);
+    color: #4f46e5;
+}
+
+/* Dark Mode - Navbar Styling */
+.dark-mode .navbar {
+    background-color: #1e293b !important;
+    border-bottom: 1px solid #334155;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.dark-mode .navbar-brand {
+    color: #e2e8f0 !important;
+}
+
+.dark-mode .nav-link {
+    color: #94a3b8 !important;
+}
+
+.dark-mode .nav-link:hover,
+.dark-mode .nav-link.active {
+    color: #818cf8 !important;
+}
+
+.dark-mode .navbar-toggler {
+    color: #e2e8f0;
+    border-color: #334155;
+}
+
+.dark-mode .navbar-toggler-icon {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.dark-mode .dropdown-menu {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+.dark-mode .dropdown-item {
+    color: #e2e8f0;
+}
+
+.dark-mode .dropdown-item:hover {
+    background-color: #334155;
+    color: #e2e8f0;
+}
+
+.dark-mode .dropdown-item.active {
+    background-color: rgba(129, 140, 248, 0.2);
+    color: #818cf8;
+}
+
+.dark-mode .dropdown-divider {
+    border-color: #334155;
+}
+
+/* Dark Mode - Header & Footer */
+.dark-mode .professional-header {
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155;
+}
+
+.dark-mode .professional-footer {
+    background-color: #1e293b;
+    border-top: 1px solid #334155;
+}
+
+.dark-mode .logo-text {
+    color: #e2e8f0;
+}
+
+.dark-mode .text-dark {
+    color: #e2e8f0 !important;
+}
+
+.dark-mode .text-muted,
+.dark-mode .text-secondary {
+    color: #94a3b8 !important;
+}
+
+.dark-mode .professional-footer a {
+    color: #94a3b8;
+}
+
+.dark-mode .professional-footer a:hover {
+    color: #e2e8f0;
+}
+
+/* Card Styling */
+.card {
+    transition: all 0.3s ease;
+}
+
+.card-header {
+    background-color: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.header-icon {
+    color: #475569;
+}
+
+/* Dark Mode - Card Styling */
+.dark-mode .card {
+    background-color: #1e293b;
+    border: none;
+}
+
+.dark-mode .card-header {
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155;
+}
+
+.dark-mode .card-body {
+    background-color: #1e293b;
+}
+
+.dark-mode .header-icon {
+    color: #94a3b8;
+}
+
+/* Breadcrumb styling */
+.breadcrumb-item a {
+    color: #6b7280;
+}
+
+.breadcrumb-item.active {
+    color: #374151;
+    font-weight: 500;
+}
+
+/* Dark Mode - Breadcrumb styling */
+.dark-mode .breadcrumb-item a {
+    color: #94a3b8;
+}
+
+.dark-mode .breadcrumb-item.active {
+    color: #e2e8f0;
+}
+
+.dark-mode .breadcrumb-item+.breadcrumb-item::before {
+    color: #64748b;
+}
+
+/* Form Switch Styling - Professional toggle switches */
+.form-switch .form-check-input {
+    width: 2.8em;
+    height: 1.4em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.form-switch .form-check-input:checked {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+    box-shadow: none;
+}
+
+.form-switch .form-check-input:focus {
+    border-color: #a5b4fc;
+    outline: 0;
+    box-shadow: 0 0 0 0.15rem rgba(79, 70, 229, 0.15);
+}
+
+/* Dark Mode - Form Switch Styling */
+.dark-mode .form-switch .form-check-input {
+    background-color: #475569;
+    border-color: #334155;
+}
+
+.dark-mode .form-switch .form-check-input:checked {
+    background-color: #818cf8;
+    border-color: #818cf8;
+}
+
+.dark-mode .form-switch .form-check-input:focus {
+    border-color: #818cf8;
+    box-shadow: 0 0 0 0.15rem rgba(129, 140, 248, 0.15);
+}
+
+/* Form Check Label Styling with better accessibility */
+.form-check {
+    padding-left: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.form-check-label {
+    cursor: pointer;
+    padding: 8px 0;
+    font-weight: 500;
+    color: #1f2937;
+    line-height: 1.5;
+}
+
+/* Better focus and active states for form controls */
+.form-check-input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.25);
+}
+
+.form-check-input:checked, 
+.form-check-input:active {
+    border-color: #4f46e5;
+    background-color: #4f46e5;
+}
+
+.form-check-input[type="checkbox"]:checked,
+.form-check-input[type="radio"]:checked {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+}
+
+.form-check-label small {
+    font-size: 0.82rem;
+    font-weight: 400;
+    color: #6b7280;
+}
+
+/* Professional icon colors */
+.icon-primary {
+    color: #4f46e5;
+}
+
+/* Dark Mode - Form Check Label Styling */
+.dark-mode .form-check-label {
+    color: #e2e8f0;
+}
+
+.dark-mode .form-check-label small {
+    color: #94a3b8;
+}
+
+.dark-mode .icon-primary {
+    color: #818cf8;
+}
+
+/* Radio button styling */
+.form-check-input[type="radio"] {
+    cursor: pointer;
+}
+
+.form-check-input[type="radio"]:checked {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+}
+
+/* Dark mode radio button styling */
+.dark-mode .form-check-input[type="radio"] {
+    background-color: #334155;
+    border-color: #475569;
+}
+
+.dark-mode .form-check-input[type="radio"]:checked {
+    background-color: #818cf8;
+    border-color: #6366f1;
+}
+
+/* Section headings */
+h3.fs-5 {
+    color: #1f2937;
+    font-weight: 600;
+}
+
+.dark-mode h3.fs-5 {
+    color: #e2e8f0;
+}
+
+/* Preference Options Group */
+.preference-options {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+}
+
+/* Dark Mode - Preference Options Group */
+.dark-mode .preference-options {
+    background-color: #263245;
+    border: 1px solid #334155;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Select All Container Styling */
+.select-all-container {
+    background-color: transparent;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.select-all-container .form-check-label {
+    font-weight: 500;
+    color: #4f46e5;
+}
+
+/* Dark Mode - Select All Container */
+.dark-mode .select-all-container {
+    border-bottom: 1px solid #334155;
+}
+
+.dark-mode .select-all-container .form-check-label {
+    color: #818cf8;
+}
+
+.dark-mode hr {
+    border-color: #334155;
+}
+
+/* Button Styling with Enhanced Active/Focus States */
+.btn-primary {
+    padding: 0.5rem 1.5rem;
+    background-color: #4f46e5;
+    border: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    font-size: 1.1rem;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.btn-primary:focus {
+    background-color: #4338ca;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.25);
+}
+
+.btn-primary:active {
+    background-color: #3730a3 !important;
+    transform: translateY(1px);
+    box-shadow: 0 2px 4px rgba(79, 70, 229, 0.3);
+}
+
+.btn-cancel {
+    color: #6b7280;
+    font-weight: 500;
+    font-size: 1.05rem;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.btn-cancel:hover {
+    color: #4b5563;
+    background-color: #f3f4f6;
+}
+
+.btn-cancel:focus {
+    color: #4b5563;
+    box-shadow: 0 0 0 3px rgba(107, 114, 128, 0.2);
+}
+
+.btn-cancel:active {
+    color: #374151;
+    background-color: #e5e7eb;
+}
+
+/* Dark Mode - Button Styling */
+.dark-mode .btn-primary {
+    background-color: #818cf8;
+}
+
+.dark-mode .btn-primary:hover, 
+.dark-mode .btn-primary:focus {
+    background-color: #6366f1;
+    box-shadow: 0 2px 5px rgba(129, 140, 248, 0.4);
+}
+
+.dark-mode .btn-cancel {
+    color: #94a3b8;
+}
+
+.dark-mode .btn-cancel:hover {
+    color: #e2e8f0;
+}
+
+/* Alert Styling */
+.alert-success {
+    background-color: #f0fdf4;
+    color: #166534;
+    border: 1px solid #dcfce7;
+    border-radius: 6px;
+    animation: fadeIn 0.5s;
+}
+
+/* Enhanced Alert Styling */
+.alert-success {
+    background-color: #f0fdf4;
+    color: #166534;
+    border: 1px solid #dcfce7;
+    border-radius: 8px;
+    animation: fadeIn 0.6s;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Dark Mode - Alert Styling */
+.dark-mode .alert-success {
+    background-color: #064e3b;
+    color: #d1fae5;
+    border: 1px solid #065f46;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Aria-hidden elements */
+[aria-hidden="true"] {
+    pointer-events: none;
+}
+
+/* Thank you animation */
+@keyframes emphasize {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+#successMessage strong {
+    display: inline-block;
+    animation: emphasize 1s ease-in-out;
+}
+
+/* Icons Styling */
+.bi {
+    font-size: 1.1rem;
+    vertical-align: middle;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Skip link and Back to top improvements */
+#backToTop {
+    display: inline-flex;
+    align-items: center;
+    color: #6b7280;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+#backToTop:hover {
+    color: #4b5563;
+    background-color: #f3f4f6;
+}
+
+#backToTop:focus {
+    outline: 2px solid #4f46e5;
+    outline-offset: 2px;
+    color: #4f46e5;
+}
+
+#backToTop i {
+    font-size: 1.2rem;
+    margin-right: 0.5rem;
+}
+
+.dark-mode #backToTop {
+    color: #94a3b8;
+}
+
+.dark-mode #backToTop:hover {
+    color: #e2e8f0;
+    background-color: #334155;
+}
+
+.dark-mode #backToTop:focus {
+    outline: 2px solid #818cf8;
+    color: #818cf8;
+}
+
+/* Mobile-First Adjustments */
+.form-check-input[type="checkbox"], 
+.form-check-input[type="radio"] {
+    min-width: 20px;
+    min-height: 20px;
+}
+
+.form-check-label {
+    line-height: 1.4;
+    word-break: break-word;
+    hyphens: auto;
+}
+
+/* Touch Target Improvements */
+.form-check {
+    margin-bottom: 1rem;
+    padding: 0.5rem 0;
+}
+
+.form-check-input {
+    cursor: pointer;
+}
+
+.navbar-toggler {
+    padding: 8px;
+}
+
+.dropdown-item {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+/* Fix for the fixed navbar */
+body {
+    padding-top: 60px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: inherit;
+        padding: 1rem;
+        margin-top: 0.5rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    
+    .dark-mode .navbar-collapse {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+    
+    .dropdown-menu {
+        border: none;
+        background-color: transparent;
+        padding: 0 0 0 1rem;
+        margin-top: 0;
+        box-shadow: none;
+    }
+    
+    .dark-mode .dropdown-menu {
+        background-color: transparent;
+    }
+    
+    .dropdown-item {
+        padding: 0.5rem 1rem;
+    }
+    
+    .dropdown-divider {
+        margin: 0.5rem 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .card-header h2 {
+        font-size: 1.2rem;
+    }
+    
+    .form-check-label {
+        font-size: 0.95rem;
+    }
+    
+    .form-switch .form-check-input {
+        width: 2.5em;
+        height: 1.25em;
+    }
+    
+    .bi {
+        font-size: 1rem;
+    }
+    
+    .professional-header .logo-text {
+        font-size: 1rem;
+    }
+    
+    .preference-options {
+        padding: 15px;
+    }
+    
+    .card-body {
+        padding: 1.25rem;
+    }
+    
+    /* Hide duplicate header on mobile */
+    .professional-header {
+        display: none;
+    }
+    
+    body {
+        padding-top: 56px;
+    }
+}
+
+@media (max-width: 576px) {
+    .form-check {
+        padding-left: 2rem;
+    }
+    
+    .form-check-label small {
+        font-size: 0.8rem;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .preference-options {
+        padding: 10px;
+    }
+    
+    /* Larger form controls for touch */
+    .form-check-input {
+        transform: scale(1.1);
+    }
+    
+    .navbar-brand {
+        font-size: 1rem;
+    }
+    
+    /* Increase spacing for footer links */
+    .professional-footer a {
+        padding: 0.5rem 0;
+        display: inline-block;
+    }
+}
+
+/* Tap highlight color */
+@media (hover: none) {
+    .form-check-label:active,
+    .btn-primary:active,
+    .nav-link:active {
+        background-color: rgba(0, 0, 0, 0.05);
+    }
+    
+    .dark-mode .form-check-label:active,
+    .dark-mode .btn-primary:active,
+    .dark-mode .nav-link:active {
+        background-color: rgba(255, 255, 255, 0.05);
+    }
+}
